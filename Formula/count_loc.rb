@@ -1,8 +1,8 @@
 class CountLoc < Formula
   desc "Source statistics: lines of code, comments, tests and long functions"
   homepage "https://github.com/minjcore/count_loc"
-  url "https://github.com/minjcore/count_loc/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "3ec6ca66e5dd02b6412ca9a7545cc427f75d7428801a3c0888d7244ef20e2860"
+  url "https://github.com/minjcore/count_loc/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "237bbf2cdcfe347724a9bdef64bfb3d06ebacca2681e1d198f40e3862de218a5"
   license "MIT"
   head "https://github.com/minjcore/count_loc.git", branch: "main"
 
